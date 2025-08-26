@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Loja Crocs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+        href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css"
+        rel="stylesheet"
+    />
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header class="p-5">
+        <nav class="container d-flex justify-content-between align-items-center">
+            <img src="lojo da luiza crocs store.png"alt="Logo Crocs" class="nav-img" loading="lazy" width="150" />
+            <ul class="nav mt-5">
+                <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="#produtos">Produtos</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+
+            <div id="acessibilidade" class="menu-acessibilidade">
+                <button
+                    id="botao-acessibilidade"
+                    class="btn btn-primary rotacao-botao fw-bold"
+                    aria-expanded="false"
+                    aria-controls="opcoes-acessibilidade"
+                >
+                    Acessibilidade
+                </button>
+                <div
+                    id="opcoes-acessibilidade"
+                    class="opcoes-acessibilidade apresenta-lista"
+                >
+                    <button id="aumentar-fonte" class="btn btn-primary fw-bold">A +</button>
+                    <button id="diminuir-fonte" class="btn btn-primary fw-bold">A -</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <section id="inicio" class="my-5 position-relative">
+            <div
+                class="inicio-fundo d-flex justify-content-between align-items-center position-relative"
+            >
+                <div class="esquerda-conteudo">
+                    <h1 class="display-4 text-white fst-italic fw-bold">
+                        bem vindo
+                    </h1>
+                    <img src= "crocs barbie.png"
+                        src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Crocs_logo.svg"
+                        class="mb-3"
+                        width="300"
+                        alt="Logo Crocs"
+                        loading="lazy"
+                    />
+                    <a
+                        href="#produtos"
+                        class="btn btn-primary btn-lg botao-inicio fw-semibold"
+                        >Confira nossos modelos!</a
+                    >
+                </div>
+                <img src="crocs rosa e verde.png"
+                    src="https://cdn.pixabay.com/photo/2017/03/19/23/56/crocs-2150586_1280.jpg"
+                    alt="Vários modelos de Crocs em exposição"
+                    title="Modelos de Crocs"
+                    class="img-fluid img-inicio"
+                />
+            </div>
+        </section>
+
+        <section id="produtos" class="my-5 pt-6 secao-tropicalia">
+            <div class="container d-flex align-items-center justify-content-center flex-wrap gap-4">
+                <div class="col-4 d-flex justify-content-center">
+                    <img src="projeto malu.png"
+                        src="https://cdn.pixabay.com/photo/2017/02/19/10/47/crocs-2072376_1280.jpg"
+                        class="rounded-pill"
+                        alt="Crocs Classic Clog azul"
+                        width="273"
+                        height="331"
+                        loading="lazy"
+                    />
+                </div>
+                <div class="col-4 d-flex justify-content-center">
+                    <img src= "crocs tuturuga.png"
+                        src="https://cdn.pixabay.com/photo/2017/03/19/23/56/crocs-2150579_1280.jpg"
+                        class="rounded-pill"
+                        alt="Crocs em cor vermelha"
+                        width="273"
+                        height="331"
+                        loading="lazy"
+                    />
+                </div>
+                <div class="col-4 d-flex justify-content-center">
+                   <img src= "crocs verde agua.png"
+                        src="https://cdn.pixabay.com/photo/2022/04/21/20/02/crocs-7145209_1280.jpg"
+                        class="rounded-pill"
+                        alt="Crocs com design moderno"
+                        width="273"
+                        height="331"
+                        loading="lazy"
+                    />
+                </div>
+            </div>
+
+            <div class="mt-4 text-center">
+                <h2>Nossos Crocs</h2>
+                <p class="p-2">
+                    Explore nossa coleção de Crocs confortáveis, estilosos e perfeitos para
+                    o dia a dia. Temos modelos para todos os gostos e idades!
+                </p>
+            </div>
+        </section>
+
+        <section id="contato" class="my-5">
+            <div class="container p-5 d-flex justify-content-center">
+                <div class="col-md-8 col-lg-10 rounded-5 formulario">
+                    <h2 class="mb-3">Fale conosco</h2>
+                    <form>
+                        <div class="form-group mb-3">
+                            <label for="nome">Nome</label>
+                            <input
+                                type="text"
+                                id="nome"
+                                name="nome"
+                                class="form-control rounded-3 mt-1"
+                                placeholder="Digite seu nome completo"
+                            />
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="email">Email</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                class="form-control rounded-3 mt-1"
+                                placeholder="Digite seu email"
+                            />
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea
+                                id="mensagem"
+                                name="mensagem"
+                                class="form-control rounded-4 mt-2"
+                                rows="4"
+                                placeholder="Escreva sua mensagem"
+                            ></textarea>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button
+                                type="submit"
+                                class="btn btn-primary btn-lg rounded-pill"
+                            >
+                                Enviar mensagem
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center p-3 fst-italic">
+        <p>Acompanhe nossas redes sociais:</p>
+        <i class="bi bi-whatsapp"></i>
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-facebook"></i>
+        <p class="mt-3">
+            Desenvolvido por Maria Luiza Salgado. Projeto estudantil sem fins comerciais.
+        </p>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const botaoDeAcessibilidade = document.getElementById(
+                "botao-acessibilidade"
+            );
+            const opcoesDeAcessibilidade = document.getElementById(
+                "opcoes-acessibilidade"
+            );
+
+            botaoDeAcessibilidade.addEventListener("click", function () {
+                botaoDeAcessibilidade.classList.toggle("rotacao-botao");
+                opcoesDeAcessibilidade.classList.toggle("apresenta-lista");
+
+                const expanded =
+                    botaoDeAcessibilidade.getAttribute("aria-expanded") === "true";
+                botaoDeAcessibilidade.setAttribute("aria-expanded", !expanded);
+            });
+
+            const aumentaFonteBotao = document.getElementById("aumentar-fonte");
+            const diminuiFonteBotao = document.getElementById("diminuir-fonte");
+
+            let tamanhoAtualFonte = 1;
+
+            aumentaFonteBotao.addEventListener("click", function () {
+                if (tamanhoAtualFonte < 2) {
+                    tamanhoAtualFonte += 0.1;
+                    document.body.style.fontSize = `${tamanhoAtualFonte.toFixed(
+                        1
+                    )}rem`;
+                }
+            });
+
+            diminuiFonteBotao.addEventListener("click", function () {
+                if (tamanhoAtualFonte > 0.8) {
+                    tamanhoAtualFonte -= 0.1;
+                    document.body.style.fontSize = `${tamanhoAtualFonte.toFixed(
+                        1
+                    )}rem`;
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
